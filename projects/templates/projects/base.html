@@ -61,7 +61,11 @@
             <p class="mb-0">&copy; {% now "Y" %} Ava Rarey</p>
             <div class="d-flex flex-wrap gap-3">
                 <a href="{% url 'contact' %}">Get in touch <span aria-hidden="true">&rarr;</span></a>
-                <a href="{% url 'admin:projects_contactmessage_changelist' %}">Admin login</a>
+                {% if request.user.is_staff and perms.projects.view_contactmessage %}
+                <a href="{% url 'inbox' %}">Inbox</a>
+                {% else %}
+                <a href="{% url 'inbox_login' %}">Log in</a>
+                {% endif %}
             </div>
         </div>
     </footer>

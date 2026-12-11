@@ -1,0 +1,43 @@
+{% extends 'projects/base.html' %}
+
+{% block title %}Inbox{% endblock %}
+
+{% block content %}
+<header class="section-heading">
+    <h1>Inbox</h1>
+    <form method="post" action="{% url 'inbox_logout' %}">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-outline-secondary">Log out</button>
+    </form>
+</header>
+
+<div class="d-grid gap-3">
+    {% for submission in page %}
+    <article class="card content-card">
+        <h2 class="h3 mb-2">{{ submission.subject }}</h2>
+        <p class="mb-1">
+            <strong>{{ submission.name }}</strong>
+            &middot; <a href="mailto:{{ submission.email }}">{{ submission.email }}</a>
+        </p>
+        <p class="text-secondary small">
+            <time datetime="{{ submission.received_at|date:'c' }}">{{ submission.received_at|date:"M j, Y, g:i a T" }}</time>
+        </p>
+        <p class="mb-0">{{ submission.message|linebreaksbr }}</p>
+    </article>
+    {% empty %}
+    <p>No messages yet. New submissions from the Contact page will appear here.</p>
+    {% endfor %}
+</div>
+
+{% if page.has_other_pages %}
+<nav class="d-flex flex-wrap gap-3 align-items-center mt-4" aria-label="Inbox pages">
+    {% if page.has_previous %}
+    <a href="?page={{ page.previous_page_number }}">Newer messages</a>
+    {% endif %}
+    <span>Page {{ page.number }} of {{ page.paginator.num_pages }}</span>
+    {% if page.has_next %}
+    <a href="?page={{ page.next_page_number }}">Older messages</a>
+    {% endif %}
+</nav>
+{% endif %}
+{% endblock %}

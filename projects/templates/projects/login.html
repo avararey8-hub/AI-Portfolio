@@ -1,0 +1,32 @@
+{% extends 'projects/base.html' %}
+
+{% block title %}Log in{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <section class="col-md-8 col-lg-5" aria-labelledby="login-heading">
+        <div class="card content-card">
+            <h1 id="login-heading" class="h2">Log in</h1>
+            <p>Sign in to view your portfolio messages.</p>
+
+            <form method="post">
+                {% csrf_token %}
+                {% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+                {% if form.non_field_errors %}
+                <div class="alert alert-danger" role="alert">{{ form.non_field_errors }}</div>
+                {% endif %}
+                {% for field in form %}
+                <div class="mb-3">
+                    {{ field.label_tag }}
+                    {{ field }}
+                    {% if field.errors %}
+                    <div class="text-danger small mt-1">{{ field.errors }}</div>
+                    {% endif %}
+                </div>
+                {% endfor %}
+                <button type="submit" class="btn btn-primary">Log in</button>
+            </form>
+        </div>
+    </section>
+</div>
+{% endblock %}

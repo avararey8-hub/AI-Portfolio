@@ -1,8 +1,12 @@
 from django.contrib import messages
+from django.contrib.admin.views.decorators import staff_member_required
+from django.contrib.auth.decorators import permission_required
+from django.core.paginator import Paginator
 from django.shortcuts import get_object_or_404, redirect, render
+from django.views.decorators.cache import never_cache
 
 from .forms import ContactForm
-from .models import Project
+from .models import ContactMessage, Project
 
 
 # DinkUp, Fateful Night in Foster, and Delish Recipes, in display order.
@@ -57,3 +61,12 @@ def contact(request):
             return redirect('contact')
 
     return render(request, 'projects/contact.html', {'form': form})
+
+
+@never_cache
+@staff_member_required(login_url='inbox_login')
+@permission_required('projects.view_contactmessage', raise_exception=True)
+def inbox(request):
+    submissions = ContactMessage.objects.order_by('-received_at', '-pk')
+    page = Paginator(submissions, 20).get_page(request.GET.get('page'))
+    return render(request, 'projects/inbox.html', {'page': page})
