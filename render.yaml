@@ -1,0 +1,21 @@
+databases:
+  - name: ava-portfolio-db
+    plan: free
+    ipAllowList: []
+
+services:
+  - type: web
+    name: ava-portfolio
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python manage.py collectstatic --noinput
+    startCommand: python manage.py migrate --noinput && python manage.py setup_portfolio_admin && gunicorn portfolio.wsgi:application
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: ava-portfolio-db
+          property: connectionString
+      - key: DJANGO_SUPERUSER_PASSWORD
+        sync: false

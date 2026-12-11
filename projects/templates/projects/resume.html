@@ -1,0 +1,78 @@
+{% extends 'projects/base.html' %}
+{% load static %}
+
+{% block title %}Resume{% endblock %}
+
+{% block content %}
+
+<header class="d-flex flex-wrap align-items-center gap-3 mb-4">
+    <h1 class="mb-0">Resume</h1>
+    <a class="btn btn-primary" href="{% static 'projects/Ava Rarey 26 Resume - PDF.pdf' %}" download>
+        Download resume (PDF)
+    </a>
+</header>
+
+<div class="card content-card">
+
+    <h2 class="mb-3">Professional Summary</h2>
+
+    <p class="mb-0">
+        Baylor University student studying Management
+        Information Systems and Human Resource Management
+        with an interest in artificial intelligence,
+        business strategy, and technology-driven solutions.
+    </p>
+
+    <hr class="my-4">
+
+    <h2 class="mb-3">Education</h2>
+
+    <h3 class="mb-1">Baylor University</h3>
+    <p class="text-secondary mb-2">Waco, Texas &middot; Expected graduation May 2027</p>
+    <p class="mb-0">Management Information Systems and Human Resource Management</p>
+
+    <hr class="my-4">
+
+    <h2 class="mb-3">Work Experience</h2>
+
+    <h3 class="mb-1">Hilltop Holdings | Human Resources Intern</h3>
+    <p class="text-secondary mb-2">Dallas, Texas &middot; May 2026 &ndash; July 2026</p>
+    <ul class="mb-0">
+        <li>Planned employee and intern engagement events, coordinating communications, scheduling, and logistics.</li>
+        <li>Cleaned and analyzed attendance and engagement data, then prepared reports and presentations on workforce trends and survey results for leadership.</li>
+        <li>Screened résumés, researched employee career outcomes, and met with managers to understand departmental roles and staffing needs.</li>
+        <li>Used Oracle HRIS, Indeed, and LinkedIn Recruiter to support recruiting and candidate tracking.</li>
+        <li>Supported onboarding, benefits, compensation, and payroll processes.</li>
+    </ul>
+
+    <h3 class="mt-4 mb-1">Aerie | Sales Associate</h3>
+    <p class="text-secondary mb-2">Frisco, Texas &middot; July 2022 &ndash; Present</p>
+
+    <ul class="mb-0">
+        <li>Provide customer service and resolve customer inquiries.</li>
+        <li>Organize merchandise and maintain inventory.</li>
+        <li>Collaborate with team members to achieve sales goals.</li>
+    </ul>
+
+    <h3 class="mt-4 mb-1">Panera Bread | Team Member</h3>
+    <p class="text-secondary mb-2">Prosper, Texas &middot; August 2021 &ndash; July 2022</p>
+
+    <ul class="mb-0">
+        <li>Provided customer service in a fast-paced environment.</li>
+        <li>Processed customer transactions.</li>
+        <li>Collaborated with team members to support daily operations.</li>
+    </ul>
+
+    <hr class="my-4">
+
+    <h2 class="mb-3">Campus Involvement</h2>
+
+    <ul class="mb-0">
+        <li>Alpha Chi Omega</li>
+        <li>Women in Business</li>
+        <li>Bear Association of Human Resources (BAHR)</li>
+    </ul>
+
+</div>
+
+{% endblock %}

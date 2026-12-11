@@ -1,0 +1,74 @@
+﻿{% extends 'projects/base.html' %}
+
+{% block title %}Contact{% endblock %}
+
+{% block content %}
+
+<h1 class="mb-4">Contact</h1>
+
+<div class="card content-card">
+
+    <h2>Let’s connect</h2>
+
+    <p class="lead">
+        Thank you for taking the time to explore my portfolio.
+    </p>
+
+    <p>
+        I am interested in connecting with professionals
+        and exploring opportunities in artificial intelligence,
+        information systems, human resources, and business.
+    </p>
+
+    <hr>
+
+    <h5>Email</h5>
+
+    <p>
+        <a href="mailto:avararey8@gmail.com">
+            avararey8@gmail.com
+        </a>
+    </p>
+
+    <h5>LinkedIn</h5>
+
+    <p>
+        <a href="https://www.linkedin.com/in/avararey" target="_blank" rel="noopener noreferrer">
+            Connect with me on LinkedIn
+        </a>
+    </p>
+
+    <h5>Location</h5>
+
+    <p>Waco, Texas</p>
+
+    <hr>
+
+    <section aria-labelledby="message-heading">
+        <h2 id="message-heading">Send a message</h2>
+
+        {% for message in messages %}
+        <p class="alert alert-success" role="status">{{ message }}</p>
+        {% endfor %}
+
+        <form method="post" action="{% url 'contact' %}">
+            {% csrf_token %}
+            {{ form.non_field_errors }}
+
+            {% for field in form %}
+            <div class="mb-3">
+                {{ field.label_tag }}
+                {{ field }}
+                {% if field.errors %}
+                <div class="text-danger small mt-1">{{ field.errors }}</div>
+                {% endif %}
+            </div>
+            {% endfor %}
+
+            <button type="submit" class="btn btn-primary">Send message</button>
+        </form>
+    </section>
+
+</div>
+
+{% endblock %}

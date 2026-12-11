@@ -1,0 +1,51 @@
+﻿{% extends 'projects/base.html' %}
+
+{% block title %}About Me{% endblock %}
+
+{% block content %}
+<section class="hero about-hero" aria-labelledby="about-title">
+    <div class="hero-copy">
+        <p class="eyebrow">About me</p>
+        <h1 id="about-title">Hi, I’m Ava.</h1>
+        <p class="hero-heading">I’m interested in how technology can improve the way people work.</p>
+        <p class="hero-description mb-0">I study Management Information Systems and Human Resource Management at Baylor University. I’ve explored both sides of that work through AI coursework and a human resources internship at Hilltop Holdings.</p>
+    </div>
+
+    <aside class="hero-profile" aria-label="Education">
+        <p class="eyebrow">Education</p>
+        <p class="profile-title">Baylor University</p>
+        <p class="mb-2">B.B.A. in Management Information Systems and Human Resource Management</p>
+        <p>Expected graduation &middot; May 2027</p>
+    </aside>
+</section>
+
+<section class="home-section" aria-labelledby="experience-heading">
+    <div class="section-heading">
+        <h2 id="experience-heading">What I’ve worked on</h2>
+    </div>
+    <div class="row g-4">
+        <div class="col-md-6">
+            <article class="card p-4 h-100">
+                <h3>Human resources at Hilltop Holdings</h3>
+                <p>As a Human Resources Intern, I helped plan employee and intern events, supported recruiting, and turned attendance and survey data into reports for leadership.</p>
+                <a class="text-link mt-auto align-self-start" href="{% url 'resume' %}">View resume <span aria-hidden="true">&rarr;</span></a>
+            </article>
+        </div>
+        <div class="col-md-6">
+            <article class="card p-4 h-100">
+                <h3>AI and business coursework</h3>
+                <p>My coursework gave me hands-on experience with workflow automation, machine learning, AI agents, and web development. I’m especially interested in how these tools can support business decisions.</p>
+                <a class="text-link mt-auto align-self-start" href="{% url 'projects' %}">Explore my projects <span aria-hidden="true">&rarr;</span></a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="contact-panel" aria-labelledby="about-contact-heading">
+    <div>
+        <h2 id="about-contact-heading">Let’s connect</h2>
+        <p class="mb-0">I’m interested in opportunities in human resources and information systems.</p>
+    </div>
+    <a class="btn btn-primary" href="{% url 'contact' %}">Get in touch <span aria-hidden="true">&rarr;</span></a>
+</section>
+{% endblock %}

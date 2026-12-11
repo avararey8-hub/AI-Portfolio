@@ -1,0 +1,110 @@
+[
+{
+  "model": "projects.project",
+  "pk": 1,
+  "fields": {
+    "title": "Delish Recipes AI Chatbot",
+    "summary": "Developed an AI-powered recipe chatbot using Chatbase to help users discover meal ideas, find recipes, and simplify meal planning.",
+    "business_problem": "Finding recipes that match individual preferences can be time-consuming, especially when users have to search through multiple websites. This project explored how an AI chatbot could make recipe discovery more efficient by providing users with an interactive and convenient way to find meal ideas.",
+    "category": "Conversational AI and Chatbot Development",
+    "tools_used": "Chatbase, Delish recipe resources, Generative AI, and Prompt Engineering",
+    "key_features": "• Interactive AI chatbot\r\n• Recipe discovery and meal ideas\r\n• Healthy meal suggestions\r\n• Easy weeknight dinner inspiration\r\n• Links to recipe resources\r\n• User-friendly interface",
+    "contribution": "I developed a recipe-focused chatbot using Chatbase. I designed the chatbot around helping users find meal ideas and created an interface that makes recipe information easier to access.",
+    "challenges": "One of the biggest challenges was making sure the chatbot provided relevant and helpful responses to different types of recipe questions. It was important to consider how users might phrase their questions and what information they would expect to receive.",
+    "lessons_learned": "I learned how to create an AI chatbot without having to build one entirely from scratch. This project helped me understand how businesses can use conversational AI to improve customer experience, provide information more efficiently, and reduce the need for manual assistance.",
+    "image": "projects/Screenshot_2026-12-09_164732.png",
+    "github_link": "",
+    "demo_link": "https://www.chatbase.co/5B46zVW0iuk-kCT2rpAlS/help"
+  }
+},
+{
+  "model": "projects.project",
+  "pk": 2,
+  "fields": {
+    "title": "Fateful Night in Foster: AI Movie Challenge",
+    "summary": "Created an AI-generated psychological thriller about three college students trapped inside Baylor's Foster building after artificial intelligence takes control.",
+    "business_problem": "Creating movie trailers and promotional materials can be expensive and time-consuming. Our team explored how generative AI could be used to create engaging marketing materials and pitch an original movie to potential investors for a hypothetical $100 million investment.",
+    "category": "Generative AI and Digital Media",
+    "tools_used": "AI image generation, AI video generation, prompt engineering, and video editing.",
+    "key_features": "• Original psychological thriller storyline\r\n• Three AI-generated movie posters: Hero, World, and Mystery\r\n• AI-generated movie trailer\r\n• Team members featured as movie characters\r\n• Baylor's Foster building as the movie setting\r\n• Dramatic lighting and bold colors\r\n• Simulated $100 million investment pitch",
+    "contribution": "I worked with my team to develop an original movie concept and use AI to bring our storyline to life. We incorporated ourselves as characters and created promotional content that would appeal to college students and potential investors.",
+    "challenges": "One of the biggest challenges was maintaining consistency between the characters, settings, and visual styles across the AI-generated content. We wanted the posters and trailer to feel like they belonged to the same movie while creating a suspenseful atmosphere.",
+    "lessons_learned": "I learned how generative AI can be used beyond traditional business tasks, especially in marketing, entertainment, and content creation. This project helped me understand the importance of detailed prompts, creativity, teamwork, and reviewing AI-generated content to achieve a desired result.",
+    "image": "projects/Screenshot_2026-12-09_102856.png",
+    "github_link": "",
+    "demo_link": "https://youtu.be/qiNr-0UpFIA"
+  }
+},
+{
+  "model": "projects.project",
+  "pk": 3,
+  "fields": {
+    "title": "Learning Log Web Application",
+    "summary": "Developed a Django web application that allows users to organize learning topics, record information, and track their learning progress.",
+    "business_problem": "Students and employees often have difficulty keeping track of information they learn over time. This project provides a centralized platform for organizing information, documenting knowledge, and supporting continuous learning. A similar application could be used by businesses for employee training and professional development.",
+    "category": "Web Development and Database Management",
+    "tools_used": "Python, Django, Visual Studio Code, and Render.",
+    "key_features": "• User registration and authentication\r\n• Personalized learning logs\r\n• Creation and organization of learning topics\r\n• Individual entries for each topic\r\n• Database storage and management\r\n• Online website deployment through Render",
+    "contribution": "I developed a web application using Python and Django that allows users to create and manage their own learning logs. I worked on connecting the website to a database, creating web pages, and deploying the application online so users could access it.",
+    "challenges": "One of the biggest challenges was understanding how the different parts of Django work together, including models, views, templates, and URLs. Connecting these components and deploying the website required troubleshooting and testing.",
+    "lessons_learned": "I learned how to develop and deploy a functional web application using Django. This project helped me better understand database management, user authentication, and how the front end and back end of a website work together. I also learned how web applications can support learning and employee development in a business setting.",
+    "image": "projects/Screenshot_2026-12-09_172152.png",
+    "github_link": "https://github.com/avararey8-hub/LearningLogProject",
+    "demo_link": "https://learninglogproject-p5w1.onrender.com/"
+  }
+},
+{
+  "model": "projects.project",
+  "pk": 4,
+  "fields": {
+    "title": "DinkUp – Pickleball Tournament Management System",
+    "summary": "Developed a pickleball tournament management application using AI-assisted programming to address the needs of a regional pickleball director and improve upon existing tournament management software.",
+    "business_problem": "A Waco regional pickleball director visited our class to discuss the limitations of her current tournament management application, Swish. The existing platform had limited free features, subscription costs, and concerns regarding score management and tournament organization. Our goal was to develop an alternative that would simplify scheduling, manage players, improve score security, and make tournaments easier to organize.",
+    "category": "AI-Assisted Web Development and Business Process Improvement",
+    "tools_used": "Python, Django, Visual Studio Code, GitHub, Render, and ChatGPT.",
+    "key_features": "• League organization by skill level and division\r\n• Automated match scheduling based on players, games, and available courts\r\n• Administrator and co-administrator access\r\n• Unique codes for players and spectators\r\n• Score tracking and restricted score editing\r\n• Win and loss tracking\r\n• Round-robin and bracket tournament formats\r\n• Tournament scheduling and court management",
+    "contribution": "I listened to the regional director's feedback, identified the problems with her existing application, and used those requirements to guide the development of DinkUp. I used AI-assisted programming to help turn her business needs into a functional web application.",
+    "challenges": "One of the biggest challenges was translating the client's requests into technical features. Tournament scheduling required considering multiple factors, including the number of players, available courts, skill levels, divisions, and games. Another challenge was balancing ease of use with security so that unauthorized users could not change scores.",
+    "lessons_learned": "I learned the importance of understanding a client's needs before developing a solution. This project helped me understand how AI can assist with software development, business process improvement, and problem-solving. I also learned that human input, testing, and feedback are necessary to ensure that technology meets actual business needs.",
+    "image": "projects/Screenshot_2026-12-09_173600.png",
+    "github_link": "https://github.com/avararey8-hub/dinkup",
+    "demo_link": "https://dinkup-gc2p.onrender.com/"
+  }
+},
+{
+  "model": "projects.project",
+  "pk": 5,
+  "fields": {
+    "title": "AceHandyMan – Multi-Agent AI Workflow",
+    "summary": "Developed an automated workflow using multiple AI agents to process customer service requests, calculate pricing, provide scheduling options, and send personalized emails to customers.",
+    "business_problem": "Handyman businesses spend a significant amount of time responding to customer requests, calculating service prices, and scheduling appointments. This project was designed to automate these tasks, reduce manual work, and improve customer response times.",
+    "category": "AI Agents & Business Process Automation",
+    "tools_used": "n8n, OpenAI, Google Forms, Google Sheets, Gmail, JavaScript, JSON, and Docker",
+    "key_features": "- Customer request collection through Google Forms.\r\n- Four specialized AI agents for intake, pricing, scheduling, and communication.\r\n- Automated pricing based on service type, location, and urgency.\r\n- Three suggested appointment options.\r\n- Automated customer emails with itemized pricing.\r\n- Manual review for requests that cannot be matched to an available service.",
+    "contribution": "I designed and developed a multi-agent workflow in n8n. I created prompts for each AI agent, connected external applications, developed pricing logic, and tested different customer requests to ensure the workflow responded appropriately.",
+    "challenges": "One of my biggest challenges was connecting Google Sheets and Gmail to n8n because of authentication and permission issues. I also had to make sure information transferred correctly between the agents and that requests without a matching service were sent for manual review.",
+    "lessons_learned": "I learned how multiple AI agents can work together to automate an entire business process. I also gained experience with prompt engineering, API integrations, troubleshooting, conditional logic, and the importance of human oversight when AI cannot confidently complete a task.",
+    "image": "projects/Screenshot_2026-12-10_124916.png",
+    "github_link": "",
+    "demo_link": ""
+  }
+},
+{
+  "model": "projects.project",
+  "pk": 6,
+  "fields": {
+    "title": "Machine Learning Project",
+    "summary": "Developed a machine learning model to classify three different species of iris flowers and evaluated its performance using a confusion matrix. The model achieved an accuracy of 97.37%.",
+    "business_problem": "Manually classifying large amounts of data can be time-consuming and lead to errors. This project demonstrates how machine learning can automatically classify data based on its characteristics, improving efficiency and supporting decision-making.",
+    "category": "Machine Learning & Data Classification",
+    "tools_used": "Python, VS Code",
+    "key_features": "- Classification of three iris flower species: Setosa, Versicolor, and Virginica.\r\n- Training and testing a machine learning model.\r\n- Confusion matrix to compare actual and predicted classifications.\r\n- Achieved 97.37% classification accuracy.\r\n- Identification of incorrect predictions and areas for improvement.",
+    "contribution": "I trained and tested a machine learning model to classify different species of iris flowers. I generated a confusion matrix to evaluate the model's performance and identify where incorrect predictions occurred.",
+    "challenges": "One of the challenges was understanding how the model distinguishes between similar flower species and interpreting the confusion matrix to determine where the model could improve.",
+    "lessons_learned": "I learned how machine learning models use existing data to make predictions and how to evaluate their accuracy. I also learned how confusion matrices can help identify weaknesses in a model beyond its overall accuracy score.",
+    "image": "projects/Screenshot_2026-12-10_151825.png",
+    "github_link": "",
+    "demo_link": ""
+  }
+}
+]

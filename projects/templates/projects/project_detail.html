@@ -1,0 +1,63 @@
+﻿{% extends 'projects/base.html' %}
+
+{% block title %}{{ project.title }}{% endblock %}
+
+{% block content %}
+
+<a href="{% url 'projects' %}" class="btn btn-outline-secondary mb-4">
+    Back to Projects
+</a>
+
+<div class="card content-card">
+
+    <span class="text-secondary">
+        {{ project.category }}
+    </span>
+
+    <h1 class="mt-2">{{ project.title }}</h1>
+
+    <p class="lead">{{ project.summary }}</p>
+
+    {% if project.image %}
+    <img src="{{ project.image.url }}" class="img-fluid rounded my-4" alt="{{ project.title }}">
+    {% endif %}
+
+    <hr>
+
+    <h3 class="mt-4">Business Problem</h3>
+    <p>{{ project.business_problem|linebreaksbr }}</p>
+
+    <h3 class="mt-4">Tools Used</h3>
+    <p>{{ project.tools_used|linebreaksbr }}</p>
+
+    <h3 class="mt-4">Key Features</h3>
+    <p>{{ project.key_features|linebreaksbr }}</p>
+
+    <h3 class="mt-4">My Role and Contribution</h3>
+    <p>{{ project.contribution|linebreaksbr }}</p>
+
+    <h3 class="mt-4">Biggest Challenge</h3>
+    <p>{{ project.challenges|linebreaksbr }}</p>
+
+    <h3 class="mt-4">What I Learned</h3>
+    <p>{{ project.lessons_learned|linebreaksbr }}</p>
+
+    <div class="mt-4">
+
+        {% if project.github_link %}
+        <a href="{{ project.github_link }}" class="btn btn-dark" target="_blank" rel="noopener noreferrer">
+            View GitHub
+        </a>
+        {% endif %}
+
+        {% if project.demo_link %}
+        <a href="{{ project.demo_link }}" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+            View Demo
+        </a>
+        {% endif %}
+
+    </div>
+
+</div>
+
+{% endblock %}

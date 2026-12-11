@@ -1,0 +1,21 @@
+﻿{% extends 'projects/base.html' %}
+
+{% block title %}Projects{% endblock %}
+
+{% block content %}
+<header class="page-heading">
+    <h1>AI projects</h1>
+    <p class="lead">Course projects in applied AI, automation, and web development.</p>
+</header>
+
+<section aria-labelledby="project-gallery-heading">
+    <h2 class="visually-hidden" id="project-gallery-heading">Project gallery</h2>
+    <div class="row g-4">
+        {% for project in projects %}
+        {% include 'projects/project_card.html' %}
+        {% empty %}
+        <p>Projects will be added soon.</p>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}
